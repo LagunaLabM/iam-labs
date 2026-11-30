@@ -4,7 +4,7 @@ Practical portfolio of Identity Governance, Hybrid Identity, and Automation labs
 
 ## Hybrid Identity & Active Directory
 
-- **[Lab 09 — AD DS & Microsoft Entra ID Hybrid Identity](Lab09-AD-DS-Hybrid-Identity/README.md)**: On-premises Windows Server 2025 AD DS/DNS deployment, Microsoft Entra Cloud Sync, and Microsoft Entra Hybrid Join validation.
+- **[Lab 09 — AD DS & Microsoft Entra ID Hybrid Identity](Lab09-AD-DS-Hybrid-Identity/Documentation/README.md)**: On-premises Windows Server 2025 AD DS/DNS deployment, Microsoft Entra Cloud Sync, and Microsoft Entra Hybrid Join validation.
 
 ## Entra ID Governance, Security & Federation
 
