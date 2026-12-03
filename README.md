@@ -6,6 +6,8 @@ Practical portfolio of Identity Governance, Hybrid Identity, and Automation labs
 
 - **[Lab 09 — AD DS & Microsoft Entra ID Hybrid Identity](Lab09-AD-DS-Hybrid-Identity/Documentation/README.md)**: On-premises Windows Server 2025 AD DS/DNS deployment, Microsoft Entra Cloud Sync, and Microsoft Entra Hybrid Join validation.
 
+* **[Lab 10 - Active Directory Security & Group Policy (GPO) Hardening](./Lab10-AD-GPO-Security-Hardening/)**: OU-segmented GPO security baselines, domain password and lockout hardening, workstation/user restrictions, and Security Event Log (ID 4740) auditing.
+
 ## Entra ID Governance, Security & Federation
 
 - **[Lab 01 — Privileged Identity Management (PIM)](Lab01-PIM-Least-Privilege/README.md)**: Just-in-Time (JIT) privileged role activation and least-privilege enforcement.
